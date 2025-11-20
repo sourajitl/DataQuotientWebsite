@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DATAQUOTIENT SOLUTION - AI Ethics Solutions & Responsible Innovation</title>
+    <meta name="description" content="Leading AI Ethics Solutions provider. Ensure compliance, transparency, and trust with our cutting-edge AI governance frameworks and audit tools.">
+    <meta name="keywords" content="AI Ethics Solutions, Responsible AI, AI Compliance, Ethical Innovation, AI Governance, Risk Assessment">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                fontFamily: {
+                    'inter': ['Inter', 'sans-serif'],
+                },
+                colors: {
+                    'primary': {
+                        50: '#eff6ff',
+                        100: '#dbeafe',
+                        500: '#3b82f6',
+                        600: '#2563eb',
+                        700: '#1d4ed8',
+                        800: '#1e3a8a',
+                        900: '#1e40af'
+                    }
+                }
+            }
+        }
+    };
+    </script>
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); }
+        .fade-in { opacity: 0; transform: translateY(20px); transition: all 0.6s ease; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+        .sticky-cta { position: fixed; bottom: 20px; right: 20px; z-index: 1000; }
+        @media (max-width: 768px) { .sticky-cta { bottom: 10px; right: 10px; } }
+    </style>
+</head>
+
+<body class="bg-white text-gray-900 antialiased">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50" data-mock="true">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <h1 class="text-xl font-bold text-primary-800">DATAQUOTIENT</h1>
+                        <p class="text-xs text-gray-600">Where AI Meets Ethics</p>
+                    </div>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-primary-600 px-3 py-2 text-sm font-medium transition duration-200">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-primary-600 px-3 py-2 text-sm font-medium transition duration-200">About</a>
+                    <a href="#services" class="text-gray-700 hover:text-primary-600 px-3 py-2 text-sm font-medium transition duration-200">Services</a>
+                    <a href="#solutions" class="text-gray-700 hover:text-primary-600 px-3 py-2 text-sm font-medium transition duration-200">Solutions</a>
+                    <a href="#case-studies" class="text-gray-700 hover:text-primary-600 px-3 py-2 text-sm font-medium transition duration-200">Impact</a>
+                    <a href="#contact" class="text-gray-700 hover:text-primary-600 px-3 py-2 text-sm font-medium transition duration-200">Contact</a>
+                    <a href="#contact" class="bg-primary-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-primary-700 transition duration-200">Book Demo</a>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button class="text-gray-700 hover:text-primary-600 focus:outline-none focus:text-primary-600" onclick="toggleMobileMenu()">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-primary-600">Home</a>
+                <a href="#about" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-primary-600">About</a>
+                <a href="#services" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-primary-600">Services</a>
+                <a href="#solutions" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-primary-600">Solutions</a>
+                <a href="#case-studies" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-primary-600">Impact</a>
+                <a href="#contact" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-primary-600">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sticky CTA Button -->
+    <div class="sticky-cta">
+        <a href="#contact" class="bg-green-500 text-white px-6 py-3 rounded-full shadow-lg hover:bg-green-600 transition duration-300 flex items-center space-x-2">
+            <i class="fas fa-calendar"></i>
+            <span class="hidden sm:inline">Book a Demo</span>
+            <span class="sm:hidden">Demo</span>
+        </a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg text-white pt-20 pb-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center py-16">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6 fade-in">
+                    Empowering Responsible AI & 
+                    <span class="text-blue-200">Ethical Innovation</span>
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 text-blue-100 max-w-3xl mx-auto fade-in">
+                    We build cutting-edge AI Ethics Solutions to ensure compliance, transparency, and trust.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4 fade-in">
+                    <a href="#contact" class="bg-white text-primary-800 px-8 py-3 rounded-md text-lg font-semibold hover:bg-gray-100 transition duration-200">Get Started</a>
+                    <a href="#contact" class="border-2 border-white text-white px-8 py-3 rounded-md text-lg font-semibold hover:bg-white hover:text-primary-800 transition duration-200">Book a Demo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Offerings -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Our Key Offerings</h2>
+                <p class="text-xl text-gray-600">Comprehensive AI ethics solutions for responsible innovation</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300 fade-in">
+                    <div class="text-green-500 text-3xl mb-4">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">AI Ethics Compliance Solutions</h3>
+                    <p class="text-gray-600">Ensure your AI systems meet regulatory standards and ethical guidelines.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300 fade-in">
+                    <div class="text-blue-500 text-3xl mb-4">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Risk Assessment & Governance</h3>
+                    <p class="text-gray-600">Build robust governance frameworks with comprehensive risk evaluation.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300 fade-in">
+                    <div class="text-purple-500 text-3xl mb-4">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">AI Audit & Transparency Tools</h3>
+                    <p class="text-gray-600">Advanced auditing capabilities for complete AI system transparency.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300 fade-in">
+                    <div class="text-orange-500 text-3xl mb-4">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Customizable Reporting</h3>
+                    <p class="text-gray-600">Dynamic dashboards with real-time insights and compliance tracking.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us -->
+    <section id="about" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-3xl font-bold text-gray-900 mb-8 fade-in">About DATAQUOTIENT</h2>
+                
+                <div class="mb-12 fade-in">
+                    <!-- Professional team working on AI ethics solutions -->
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&h=600" alt="Professional team working on AI ethics solutions" class="rounded-lg shadow-lg w-full h-64 object-cover mb-8">
+                    
+                    <div class="bg-primary-50 p-8 rounded-lg">
+                        <h3 class="text-2xl font-semibold text-primary-800 mb-4">Our Mission</h3>
+                        <p class="text-lg text-gray-700 mb-6">
+                            "To empower businesses with intelligent compliance solutions that bridge the gap between innovation and regulation."
+                        </p>
+                        
+                        <h3 class="text-2xl font-semibold text-primary-800 mb-4">Our Vision</h3>
+                        <p class="text-lg text-gray-700">
+                            "To make every AI system transparent, trustworthy, and ethically aligned with human values."
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="fade-in">
+                    <p class="text-xl text-gray-600 leading-relaxed">
+                        DATAQUOTIENT SOLUTION PRIVATE LIMITED is a pioneering company in the AI ethics space, dedicated to ensuring that artificial intelligence serves humanity responsibly. We combine cutting-edge technology with ethical frameworks to deliver solutions that build trust and ensure compliance in an AI-driven world.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4 fade-in">Our Services</h2>
+                <p class="text-xl text-gray-600 fade-in">Comprehensive AI ethics solutions tailored to your needs</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition duration-300 fade-in">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-blue-500 text-white p-3 rounded-lg mr-4">
+                            <i class="fas fa-balance-scale text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-semibold">AI Ethics Evaluator</h3>
+                    </div>
+                    <p class="text-gray-600 text-lg leading-relaxed">
+                        Comprehensive evaluation of AI systems for bias, fairness, and transparency. Generate detailed ethics reports with actionable insights and recommendations for improvement.
+                    </p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition duration-300 fade-in">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-green-500 text-white p-3 rounded-lg mr-4">
+                            <i class="fas fa-cogs text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-semibold">AI Governance & Risk Frameworks</h3>
+                    </div>
+                    <p class="text-gray-600 text-lg leading-relaxed">
+                        Build robust governance strategies with comprehensive risk scoring systems and accountability tracking mechanisms for complete AI oversight.
+                    </p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition duration-300 fade-in">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-purple-500 text-white p-3 rounded-lg mr-4">
+                            <i class="fas fa-clipboard-check text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-semibold">Audit & Compliance Automation</h3>
+                    </div>
+                    <p class="text-gray-600 text-lg leading-relaxed">
+                        Automated compliance checks for GDPR, EU AI Act, CCPA, HIPAA, and other regulations. Streamline your compliance processes with intelligent automation.
+                    </p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition duration-300 fade-in">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-orange-500 text-white p-3 rounded-lg mr-4">
+                            <i class="fas fa-chalkboard-teacher text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-semibold">Training & Consulting</h3>
+                    </div>
+                    <p class="text-gray-600 text-lg leading-relaxed">
+                        Comprehensive training programs and enterprise consulting services to educate teams and implement best practices in AI ethics and responsible innovation.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions -->
+    <section id="solutions" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4 fade-in">Solutions by Segment</h2>
+                <p class="text-xl text-gray-600 fade-in">Tailored AI ethics solutions for every organization</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div class="bg-gradient-to-br from-blue-50 to-blue-100 p-8 rounded-lg border border-blue-200 fade-in">
+                    <!-- Modern office building representing enterprises -->
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Modern office building representing enterprises" class="rounded-lg mb-6 w-full h-40 object-cover">
+                    <div class="text-blue-600 text-3xl mb-4">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-blue-800">For Enterprises</h3>
+                    <p class="text-gray-700 text-lg leading-relaxed">
+                        Comprehensive AI compliance dashboards and ethical monitoring solutions designed for large-scale enterprise environments with complex AI deployments.
+                    </p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-green-50 to-green-100 p-8 rounded-lg border border-green-200 fade-in">
+                    <!-- Startup team working collaboratively -->
+                    <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Startup team working collaboratively" class="rounded-lg mb-6 w-full h-40 object-cover">
+                    <div class="text-green-600 text-3xl mb-4">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-green-800">For Startups</h3>
+                    <p class="text-gray-700 text-lg leading-relaxed">
+                        Pre-built AI compliance modules and plug-and-play solutions that enable startups to launch faster while maintaining ethical standards from day one.
+                    </p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-purple-50 to-purple-100 p-8 rounded-lg border border-purple-200 fade-in">
+                    <!-- Government building representing public sector -->
+                    <img src="https://images.unsplash.com/photo-1494145904049-0dca59b4bbad?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Government building representing public sector" class="rounded-lg mb-6 w-full h-40 object-cover">
+                    <div class="text-purple-600 text-3xl mb-4">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-purple-800">For Governments/NGOs</h3>
+                    <p class="text-gray-700 text-lg leading-relaxed">
+                        Specialized AI ethics dashboards and societal impact assessment tools designed for public sector organizations and non-governmental entities.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies / Impact -->
+    <section id="case-studies" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4 fade-in">Success Stories & Impact</h2>
+                <p class="text-xl text-gray-600 fade-in">Real results from our AI ethics implementations</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition duration-300 fade-in">
+                    <!-- Smart home devices and IoT setup -->
+                    <img src="https://images.unsplash.com/photo-1556075798-4825dfaaf498?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Smart home devices and IoT setup" class="rounded-lg mb-6 w-full h-48 object-cover">
+                    <h3 class="text-2xl font-semibold mb-4 text-primary-800">Smart Home AI Risk Assessment</h3>
+                    <div class="flex items-center mb-4">
+                        <div class="bg-green-100 text-green-800 px-4 py-2 rounded-full text-lg font-semibold">
+                            65% Reduction in Compliance Gaps
+                        </div>
+                    </div>
+                    <p class="text-gray-600 text-lg leading-relaxed">
+                        Implemented comprehensive risk assessment framework for a leading smart home technology company, identifying and addressing critical compliance gaps while maintaining user privacy and system efficiency.
+                    </p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition duration-300 fade-in">
+                    <!-- Healthcare professionals using AI technology -->
+                    <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Healthcare professionals using AI technology" class="rounded-lg mb-6 w-full h-48 object-cover">
+                    <h3 class="text-2xl font-semibold mb-4 text-primary-800">Healthcare AI Framework</h3>
+                    <div class="flex items-center mb-4">
+                        <div class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-lg font-semibold">
+                            GDPR & EU AI Act Compliant in 4 Weeks
+                        </div>
+                    </div>
+                    <p class="text-gray-600 text-lg leading-relaxed">
+                        Deployed rapid compliance framework for a healthcare AI startup, achieving full GDPR and EU AI Act compliance while enabling faster time-to-market for critical medical AI applications.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-16 bg-primary-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4 fade-in">Why Choose DATAQUOTIENT</h2>
+                <p class="text-xl text-blue-200 fade-in">Your trusted partner for responsible AI innovation</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="text-center fade-in">
+                    <div class="bg-white bg-opacity-10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-globe text-2xl text-blue-200"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Global AI Compliance Coverage</h3>
+                    <p class="text-blue-200">Comprehensive coverage of international AI regulations and standards</p>
+                </div>
+                
+                <div class="text-center fade-in">
+                    <div class="bg-white bg-opacity-10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-lock text-2xl text-blue-200"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Enterprise-Grade Security</h3>
+                    <p class="text-blue-200">Bank-level security and encryption for all your sensitive data</p>
+                </div>
+                
+                <div class="text-center fade-in">
+                    <div class="bg-white bg-opacity-10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-chart-line text-2xl text-blue-200"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Customizable Dashboards</h3>
+                    <p class="text-blue-200">Tailored reporting and analytics to meet your specific needs</p>
+                </div>
+                
+                <div class="text-center fade-in">
+                    <div class="bg-white bg-opacity-10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-cloud text-2xl text-blue-200"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Cloud & On-Premise Deployment</h3>
+                    <p class="text-blue-200">Flexible deployment options to suit your infrastructure</p>
+                </div>
+                
+                <div class="text-center fade-in">
+                    <div class="bg-white bg-opacity-10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-handshake text-2xl text-blue-200"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Trusted Partner for AI Ethics</h3>
+                    <p class="text-blue-200">Proven track record with industry leaders and innovators</p>
+                </div>
+                
+                <div class="text-center fade-in">
+                    <div class="bg-white bg-opacity-10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-bolt text-2xl text-blue-200"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Rapid Implementation</h3>
+                    <p class="text-blue-200">Quick deployment with minimal disruption to your operations</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4 fade-in">Get in Touch</h2>
+                <p class="text-xl text-gray-600 fade-in">Ready to implement responsible AI? Let's discuss your needs.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div class="bg-gray-50 p-8 rounded-lg fade-in" data-mock="true">
+                    <h3 class="text-2xl font-semibold mb-6">Send us a message</h3>
+                    <form class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">First Name</label>
+                                <input type="text" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary-500" data-mock="true">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Last Name</label>
+                                <input type="text" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary-500" data-mock="true">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+                            <input type="email" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary-500" data-mock="true">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Company</label>
+                            <input type="text" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary-500" data-mock="true">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Service Interest</label>
+                            <select class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary-500" data-mock="true">
+                                <option>AI Ethics Evaluator</option>
+                                <option>Governance & Risk Frameworks</option>
+                                <option>Compliance Automation</option>
+                                <option>Training & Consulting</option>
+                                <option>Custom Solution</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                            <textarea rows="4" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary-500" data-mock="true"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-primary-600 text-white px-6 py-3 rounded-md font-semibold hover:bg-primary-700 transition duration-200">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Contact Information -->
+                <div class="fade-in">
+                    <h3 class="text-2xl font-semibold mb-6">Contact Information</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="bg-primary-100 text-primary-600 p-3 rounded-lg mr-4 mt-1">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900 mb-2">Registered Office</h4>
+                                <p class="text-gray-600">No 13, Badambadi, Cuttack</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-primary-100 text-primary-600 p-3 rounded-lg mr-4 mt-1">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900 mb-2">Corporate Office</h4>
+                                <p class="text-gray-600">No 21, R M Nagar, Bangalore-16</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-primary-100 text-primary-600 p-3 rounded-lg mr-4 mt-1">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900 mb-2">Email</h4>
+                                <a href="mailto:sourajitlenka@dataquotient.in" class="text-primary-600 hover:text-primary-700">sourajitlenka@dataquotient.in</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-primary-100 text-primary-600 p-3 rounded-lg mr-4 mt-1">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900 mb-2">Phone</h4>
+                                <a href="tel:+919591367657" class="text-primary-600 hover:text-primary-700">+91-9591367657</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Business professional having a video conference call -->
+                    <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Business professional having a video conference call" class="rounded-lg shadow-lg w-full h-48 object-cover mt-8">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12" data-mock="true">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <h3 class="text-2xl font-bold mb-4">DATAQUOTIENT SOLUTION</h3>
+                    <p class="text-gray-400 mb-4 text-lg">Where AI Meets Ethics</p>
+                    <p class="text-gray-300 leading-relaxed">
+                        Empowering businesses with intelligent compliance solutions that bridge the gap between innovation and regulation.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-300 hover:text-white transition duration-200">Home</a></li>
+                        <li><a href="#about" class="text-gray-300 hover:text-white transition duration-200">About</a></li>
+                        <li><a href="#services" class="text-gray-300 hover:text-white transition duration-200">Services</a></li>
+                        <li><a href="#solutions" class="text-gray-300 hover:text-white transition duration-200">Solutions</a></li>
+                        <li><a href="#contact" class="text-gray-300 hover:text-white transition duration-200">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Legal</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-200">Privacy Policy</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-200">Terms of Service</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-200">Cookie Policy</a></li>
+                    </ul>
+                    
+                    <div class="mt-6">
+                        <h5 class="font-semibold mb-3">Follow Us</h5>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-gray-400 hover:text-white text-xl transition duration-200"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" class="text-gray-400 hover:text-white text-xl transition duration-200"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="text-gray-400 hover:text-white text-xl transition duration-200"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center">
+                <p class="text-gray-400">
+                    &copy; 2024 DATAQUOTIENT SOLUTION PRIVATE LIMITED. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+    (function() {
+        // Mobile menu toggle
+        window.toggleMobileMenu = function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        };
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+                // Close mobile menu if open
+                const menu = document.getElementById('mobile-menu');
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all fade-in elements
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Form submission handler (mock implementation)
+        const form = document.querySelector('form');
+        if (form) {
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                // TODO: Implement actual form submission logic
+                alert('Thank you for your message! We will get back to you soon.');
+            });
+        }
+
+        // Sticky navigation background on scroll
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('bg-white', 'shadow-lg');
+            } else {
+                nav.classList.remove('shadow-lg');
+            }
+        });
+    })();
+    </script>
+</body>
+</html>
