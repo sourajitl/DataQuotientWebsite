@@ -30,8 +30,9 @@ jobs:
 
       - name: Create deployment package
         run: |
-          mkdir -p deploy
-          cp -r dist deploy/
+          mkdir -p deploy/dist
+          cp -r dist/* deploy/dist/
+          cp -r server/public deploy/dist/public
           cp package.json deploy/
           cp package-lock.json deploy/
           cd deploy && npm ci --omit=dev
